@@ -26,7 +26,7 @@
 <meta property="og:image" content="https://lapetitevague85.com/photos/partage.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Le séjour en fin de journée, deux verres sur la table basse et la baie ouverte sur le jardin">
+<meta property="og:image:alt" content="The living room at the end of the day, two glasses on the coffee table and the glass door open onto the garden">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="La petite vague — a house for two, between sea and marsh">
 <meta name="twitter:description" content="Fifty-five square metres for two in Saint-Hilaire-de-Riez: private terrace and garden, a study with a door that shuts, the clifftop path ten minutes away on foot.">
@@ -637,9 +637,12 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   "@type": "VacationRental",
   "@id": "https://lapetitevague85.com/#logement",
   "name": "La petite vague",
-  "url": "https://lapetitevague85.com/",
-  "sameAs": ["https://www.airbnb.fr/rooms/1789342743414899078", "https://www.instagram.com/lapetitevague85/"],
-  "description": "Maison de plain-pied de 55 m² pour deux voyageurs, avec 110 m² de terrasse et de jardin privatifs et un bureau fermé, à Saint-Hilaire-de-Riez. Corniche vendéenne à 10 minutes à pied, plage de Boisvinet à 15 minutes.",
+  "url": "https://lapetitevague85.com/en/",
+  "sameAs": [
+    "https://www.airbnb.fr/rooms/1789342743414899078",
+    "https://www.instagram.com/lapetitevague85/"
+  ],
+  "description": "A 55 m² single-level house for two guests, with 110 m² of private terrace and garden and a study with a door, in Saint-Hilaire-de-Riez (Vendée, France). The Corniche vendéenne clifftop path is 10 minutes away on foot, Boisvinet beach 15 minutes.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "223 bis rue Georges Clemenceau",
@@ -648,33 +651,91 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     "addressRegion": "Vendée",
     "addressCountry": "FR"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 46.7046, "longitude": -1.9509 },
-  "containedInPlace": { "@type": "City", "name": "Saint-Hilaire-de-Riez", "address": { "@type": "PostalAddress", "addressRegion": "Vendée", "addressCountry": "FR" } },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 46.7046,
+    "longitude": -1.9509
+  },
+  "containedInPlace": {
+    "@type": "City",
+    "name": "Saint-Hilaire-de-Riez",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Vendée",
+      "addressCountry": "FR"
+    }
+  },
   "priceRange": "75 € – 130 €",
-  "inLanguage": ["fr", "en"],
-  "floorSize": { "@type": "QuantitativeValue", "value": 55, "unitCode": "MTK" },
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 55,
+    "unitCode": "MTK"
+  },
   "numberOfBedrooms": 1,
   "numberOfBathroomsTotal": 1,
-  "occupancy": { "@type": "QuantitativeValue", "maxValue": 2, "unitText": "voyageurs" },
+  "occupancy": {
+    "@type": "QuantitativeValue",
+    "maxValue": 2,
+    "unitText": "guests"
+  },
   "checkinTime": "17:00",
   "checkoutTime": "10:00",
   "containsPlace": {
     "@type": "Accommodation",
     "additionalType": "EntirePlace",
     "numberOfBedrooms": 1,
-    "bed": { "@type": "BedDetails", "numberOfBeds": 1, "typeOfBed": "Lit double 160 cm" },
-    "occupancy": { "@type": "QuantitativeValue", "value": 2 }
+    "bed": {
+      "@type": "BedDetails",
+      "numberOfBeds": 1,
+      "typeOfBed": "Double bed, 160 cm"
+    },
+    "occupancy": {
+      "@type": "QuantitativeValue",
+      "value": 2
+    }
   },
   "petsAllowed": false,
   "smokingAllowed": false,
   "amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "Terrasse privative 55 m²", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Jardin privatif 55 m²", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Bureau fermé", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Wifi fibre", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Lave-linge", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Lave-vaisselle", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Plain-pied", "value": true }
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Private terrace, 55 m²",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Private garden, 55 m²",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Separate study with a door",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Fibre wifi",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Washing machine",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Dishwasher",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Single level, no stairs",
+      "value": true
+    }
   ],
   "image": [
     "https://lapetitevague85.com/photos/partage.jpg",
@@ -692,6 +753,76 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
 </script>
 <!-- Animations Motion (Framer Motion sans React) : source dans _mouvement/accueil.js -->
 <script src="/accueil.js" defer></script>
+<!-- FAQ-LD:DEBUT — bloc produit par _traduction/gen.py à partir de la FAQ de la page, ne pas modifier à la main -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "about": {
+    "@id": "https://lapetitevague85.com/#logement"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can we manage without a car?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and we'd recommend it. The shops are seven minutes' walk away, the clifftop path ten, the beach fifteen, the harbour twenty. The train stops at Saint-Hilaire-de-Riez, and the Île d'Yeu pier is a ten-minute walk. A car is only useful for going further inland."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is there to do when it rains?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La Bourrine du Bois Juquaud, Escale Pêche at the fish auction, the museums in Saint-Gilles, the covered market. And the house itself: a storm watched from the clifftop path is worth the trip, and you come back in to dry off in the warm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many of us can stay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Two, and only two. There is one bedroom with a 160 cm bed; the second room is a study, not a sleeping room. The house is meant for a couple, or for one person coming to work in peace. Pets are not allowed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Could we work from here for a few weeks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Out of season it's a good idea. The study is a room that shuts, with its own window, the wifi is fibre, and a stay by the month gets 25–30% off in winter. The clifftop path is ten minutes away for a lunch break."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who meets us when we arrive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Halo Conciergerie, a professional concierge service in Saint-Gilles-Croix-de-Vie. They hand over the keys, show you round the house and stay reachable for the whole stay. If you'd like, they also offer mid-stay cleaning, groceries delivered before you arrive, or help arranging something special."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are bed linen and towels provided?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The bed is made when you arrive and the towels are waiting in the shower room. There is nothing to bring."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we book, and can we cancel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bookings go through Airbnb only: the calendar there is kept up to date and the cancellation terms are the ones shown on the listing. For a question before booking, Airbnb messages are the most direct route."
+      }
+    }
+  ]
+}
+</script>
+<!-- FAQ-LD:FIN -->
 </head>
 <body>
 

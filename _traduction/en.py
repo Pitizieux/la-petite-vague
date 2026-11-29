@@ -510,6 +510,23 @@ EN = {
 "Photos de la maison": "Photos of the house",
 "Instagram · @lapetitevague85": "Instagram · @lapetitevague85",
 "Télétravail au mois": "Remote work by the month",
+"Le séjour en fin de journée, deux verres sur la table basse et la baie ouverte sur le jardin": "The living room at the end of the day, two glasses on the coffee table and the glass door open onto the garden",
+}
+
+# Données structurées (JSON-LD) de la page d'accueil : valeurs françaises à
+# remplacer dans la version anglaise. Clé = valeur française EXACTE du JSON-LD.
+LD = {
+  "Maison de plain-pied de 55 m² pour deux voyageurs, avec 110 m² de terrasse et de jardin privatifs et un bureau fermé, à Saint-Hilaire-de-Riez. Corniche vendéenne à 10 minutes à pied, plage de Boisvinet à 15 minutes.":
+    "A 55 m² single-level house for two guests, with 110 m² of private terrace and garden and a study with a door, in Saint-Hilaire-de-Riez (Vendée, France). The Corniche vendéenne clifftop path is 10 minutes away on foot, Boisvinet beach 15 minutes.",
+  "voyageurs": "guests",
+  "Lit double 160 cm": "Double bed, 160 cm",
+  "Terrasse privative 55 m²": "Private terrace, 55 m²",
+  "Jardin privatif 55 m²": "Private garden, 55 m²",
+  "Bureau fermé": "Separate study with a door",
+  "Wifi fibre": "Fibre wifi",
+  "Lave-linge": "Washing machine",
+  "Lave-vaisselle": "Dishwasher",
+  "Plain-pied": "Single level, no stairs",
 }
 
 # Métadonnées, hors corps de page : titre de l'onglet, description pour les

@@ -20,7 +20,7 @@ import html, json, os, re, sys
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ICI)
-from en import EN, META, UI
+from en import EN, META, UI, LD
 
 RACINE = os.path.join(ICI, '..')
 # LPV_PAGE / LPV_SORTIE : pour fabriquer une autre paire de pages (un aperçu, par exemple)
@@ -103,6 +103,58 @@ def traduire_corps(s, manquants):
     return ''.join(sortie)
 
 
+FAQ_DEBUT = '<!-- FAQ-LD:DEBUT — bloc produit par _traduction/gen.py à partir de la FAQ de la page, ne pas modifier à la main -->'
+FAQ_FIN = '<!-- FAQ-LD:FIN -->'
+
+
+def texte_brut(fragment):
+    return clef(html.unescape(re.sub(r'<[^>]+>', ' ', fragment)))
+
+
+def faq_ld(page, langue):
+    """FAQPage JSON-LD tiré des <details> de la section .faq : les moteurs et
+    les assistants IA lisent les questions-réponses telles qu'elles sont affichées."""
+    bloc = re.search(r'<div class="faq"[^>]*>(.*?)</div>\s*</div>\s*</section>', page, flags=re.S)
+    zone = bloc.group(1) if bloc else page
+    questions = []
+    for q, r in re.findall(r'<summary>(.*?)</summary>\s*<div class="reponse">(.*?)</details>', zone, flags=re.S):
+        questions.append({'@type': 'Question', 'name': texte_brut(q),
+                          'acceptedAnswer': {'@type': 'Answer', 'text': texte_brut(r)}})
+    donnees = {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': langue,
+               'about': {'@id': SITE + '/#logement'}, 'mainEntity': questions}
+    return (FAQ_DEBUT + '\n<script type="application/ld+json">\n'
+            + json.dumps(donnees, ensure_ascii=False, indent=2) + '\n</script>\n' + FAQ_FIN), len(questions)
+
+
+def poser_faq(page, bloc):
+    if FAQ_DEBUT in page:
+        return re.sub(re.escape(FAQ_DEBUT) + r'.*?' + re.escape(FAQ_FIN), lambda _: bloc, page, flags=re.S)
+    return page.replace('</head>', bloc + '\n</head>', 1)
+
+
+def traduire_ld(tete):
+    """Traduit les valeurs du JSON-LD VacationRental (description, équipements…)."""
+    def un_bloc(m):
+        try:
+            d = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        if d.get('@type') != 'VacationRental':
+            return m.group(0)
+        def parcourir(v):
+            if isinstance(v, dict):
+                return {k: parcourir(x) for k, x in v.items()}
+            if isinstance(v, list):
+                return [parcourir(x) for x in v]
+            if isinstance(v, str) and v in LD:
+                return LD[v]
+            return v
+        d = parcourir(d)
+        d['url'] = SITE + '/en/'
+        return m.group(1) + json.dumps(d, ensure_ascii=False, indent=2) + m.group(3)
+    return re.sub(r'(<script type="application/ld\+json">\n)(.*?)(\n</script>)', un_bloc, tete, flags=re.S)
+
+
 def meta(s, sel, valeur):
     motif = r'(<meta ' + sel + r' content=")[^"]*(")'
     return re.sub(motif, lambda m: m.group(1) + html.escape(valeur, quote=True) + m.group(2), s, count=1)
@@ -114,6 +166,8 @@ if DEBUT in fr:
     fr = re.sub(re.escape(DEBUT) + r'.*?' + re.escape(FIN), lambda _: RENVOI, fr, flags=re.S)
 else:
     fr = fr.replace('\n</body>', '\n' + RENVOI + '\n</body>', 1)
+bloc_fr, n_fr = faq_ld(fr, 'fr')
+fr = poser_faq(fr, bloc_fr)
 open(PAGE, 'w', encoding='utf-8').write(fr)
 
 # 2. Page anglaise
@@ -148,11 +202,14 @@ tete = tete.replace('<link rel="canonical" href="https://lapetitevague85.com/">'
 tete = tete.replace('<meta charset="utf-8">',
                     '<meta charset="utf-8">\n<script>window.LPV_LANGUE = \'en\';</script>', 1)
 
-en = tete + corps
+tete = traduire_ld(tete)
+bloc_en, n_en = faq_ld(corps, 'en')
+en = poser_faq(tete + corps, bloc_en)
 en = en.replace('<html lang="en">', '<html lang="en">\n<!-- Page produite par _traduction/gen.py à partir de index.html : ne pas modifier à la main. -->', 1)
 os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
 open(SORTIE, 'w', encoding='utf-8').write(en)
 
+print('FAQ balisée :', n_fr, 'questions (fr),', n_en, '(en)')
 print('en/index.html écrite :', round(len(en) / 1024), 'Ko,', len(EN), 'phrases au dictionnaire')
 if manquants:
     print(len(manquants), 'phrase(s) française(s) sans traduction :')

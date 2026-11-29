@@ -99,6 +99,36 @@ Le motion design vient de **Motion**, la bibliothèque de Framer Motion dans sa 
   interactif, sommaire, calendrier) sont dans les scripts en bas d’`index.html`, sans dépendance.
 - Hébergement Hostinger : téléverser aussi `accueil.js` et `mouvement.js`.
 
+## Référencement par les assistants IA (ChatGPT, Claude, Perplexity, Gemini, Copilot)
+
+Les assistants IA ne « connaissent » un site que si leur moteur de recherche l'a indexé :
+Bing pour ChatGPT, Copilot et DuckDuckGo, Brave pour Claude, Google pour Gemini, un index
+propre pour Perplexity. Ce qui est en place dans le dépôt :
+
+- `robots.txt` autorise nommément les robots de recherche des IA (OAI-SearchBot,
+  Claude-SearchBot, PerplexityBot…) et ceux d'entraînement (GPTBot, ClaudeBot…). Pour refuser
+  l'entraînement seulement, passez ces derniers en `Disallow: /`.
+- `llms.txt` : fiche d'identité de la maison en Markdown, à tenir à jour si les tarifs ou les
+  pages changent. Effet non prouvé à ce jour, mais sans risque.
+- Données structurées (JSON-LD) : `VacationRental` sur l'accueil, traduit dans `/en/`, et
+  `FAQPage` tiré automatiquement de la FAQ visible. Les deux sont produits ou mis à jour par
+  `cd _traduction && python3 gen.py` : relancez-le après toute modification de la FAQ.
+- IndexNow : à chaque envoi sur `main`, `.github/workflows/indexnow.yml` signale les pages du
+  sitemap à Bing et aux moteurs partenaires. La clé est le fichier `8bc700d4…e8df.txt` à la
+  racine : **ne le supprimez pas**.
+
+À faire hors du dépôt, une fois :
+
+1. **Bing Webmaster Tools** (bing.com/webmasters) → *Importer depuis Google Search Console*
+   (le site y est déjà vérifié) → envoyer `https://lapetitevague85.com/sitemap.xml`.
+2. **Google Search Console** : renvoyer le sitemap, puis *Inspection de l'URL* → *Demander
+   une indexation* pour l'accueil et `/en/`.
+3. Des liens vers le site depuis des pages déjà indexées : office de tourisme, mairie,
+   Instagram, l'annonce Airbnb si elle l'autorise. C'est ce qui fait découvrir le site à Brave
+   et à Perplexity, qui n'ont pas d'outil de soumission.
+4. Vérifier de temps en temps : demander à ChatGPT, Claude ou Perplexity « location pour deux
+   à Saint-Hilaire-de-Riez avec bureau » et voir si la maison est citée.
+
 ## Calendrier des disponibilités
 
 La section Réserver affiche les dates libres et réservées, recopiées du calendrier Airbnb.

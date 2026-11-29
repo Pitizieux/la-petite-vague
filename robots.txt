@@ -1,4 +1,52 @@
+# La petite vague — robots.txt
+# Tout le site est public et ouvert à tous les robots.
+# Les assistants IA sont nommés explicitement : leurs moteurs de recherche
+# (ChatGPT, Claude, Perplexity, Gemini, Copilot…) peuvent lire et citer le site.
+
 User-agent: *
+Allow: /
+
+# Recherche et réponses des assistants IA
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# Entraînement des modèles : autorisé aussi, pour que les IA « connaissent »
+# la maison. Pour s'y opposer, remplacer « Allow: / » par « Disallow: / »
+# sous les noms ci-dessous (cela ne retire pas le site des réponses en direct).
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://lapetitevague85.com/sitemap.xml

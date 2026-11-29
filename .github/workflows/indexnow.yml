@@ -1,0 +1,47 @@
+# Prévient Bing (et donc ChatGPT, Copilot, DuckDuckGo) ainsi que les autres moteurs
+# IndexNow à chaque publication : ils viennent relire les pages en quelques heures
+# au lieu de quelques semaines. La clé est publique par nature : c'est le fichier
+# 8bc700d41fb7454fb57f2e39af77e8df.txt à la racine du site, qui prouve qu'on en est
+# le propriétaire. Ne le supprimez pas.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "sitemap.xml"
+      - "llms.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Attendre la mise en ligne par GitHub Pages
+        run: sleep 120
+      - name: Envoyer les adresses du sitemap
+        run: |
+          python3 - <<'EOF'
+          import json, re, urllib.request
+          cle = "8bc700d41fb7454fb57f2e39af77e8df"
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
+          corps = json.dumps({
+              "host": "lapetitevague85.com",
+              "key": cle,
+              "keyLocation": f"https://lapetitevague85.com/{cle}.txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=corps,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print("IndexNow :", r.status, "-", len(urls), "adresses envoyées")
+          except urllib.error.HTTPError as e:
+              print("IndexNow a répondu", e.code, e.read()[:300])
+              raise SystemExit(0 if e.code in (200, 202) else 1)
+          EOF
