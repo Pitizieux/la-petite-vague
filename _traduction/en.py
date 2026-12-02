@@ -518,6 +518,7 @@ EN = {
 LD = {
   "Maison de plain-pied de 55 m² pour deux voyageurs, avec 110 m² de terrasse et de jardin privatifs et un bureau fermé, à Saint-Hilaire-de-Riez. Corniche vendéenne à 10 minutes à pied, plage de Boisvinet à 15 minutes.":
     "A 55 m² single-level house for two guests, with 110 m² of private terrace and garden and a study with a door, in Saint-Hilaire-de-Riez (Vendée, France). The Corniche vendéenne clifftop path is 10 minutes away on foot, Boisvinet beach 15 minutes.",
+  "La petite vague – maison pour deux à Saint-Hilaire-de-Riez": "La petite vague – a house for two in Saint-Hilaire-de-Riez",
   "voyageurs": "guests",
   "Lit double 160 cm": "Double bed, 160 cm",
   "Terrasse privative 55 m²": "Private terrace, 55 m²",
