@@ -1,5 +1,7 @@
 # La petite vague
 
+**Site en ligne : [lapetitevague85.com](https://lapetitevague85.com)** — maison de vacances pour deux à Saint-Hilaire-de-Riez (Vendée), réservable sur [Airbnb](https://www.airbnb.fr/rooms/1789342743414899078).
+
 Site vitrine d’une maison de 55 m² en location saisonnière, entre mer et marais,
 223 bis rue Georges Clemenceau — 85270 Saint-Hilaire-de-Riez.
 Une seule page, sans dépendance ni outil de build : `index.html` + le dossier `photos/`.
