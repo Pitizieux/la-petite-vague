@@ -254,5 +254,11 @@ svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {VB_W} {VB_H}" rol
        f'font-family="{MAIN}">\n' + '\n'.join(out) + '\n</svg>\n')
 import re as _re
 svg = _re.sub(r'(\d)\.0(?=[,\s"])', r'\1', svg)
+# les hachures partent dans photos/plan-hachures.svg (voir decoupe.py)
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from decoupe import decouper, FICHIER
+svg, _hachures = decouper(svg)
+open(FICHIER,'w',encoding='utf-8').write(_hachures)
 open('_plan/plan.svg','w',encoding='utf-8').write(svg)
 print('viewBox', VB_W, VB_H, '|', len(svg), 'octets')
