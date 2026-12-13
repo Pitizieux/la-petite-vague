@@ -269,6 +269,11 @@ inline dans `index.html` (section « La maison »). Il est régénéré par `_pl
 modifiez le script, relancez-le, et recollez le contenu de `_plan/plan.svg` à la place
 du `<svg>` existant.
 
+Les hachures des murs (un millier de traits, 180 Ko) ne sont plus dans la page : `gen.py`
+les écrit dans `photos/plan-hachures.svg`, que le plan affiche par une balise `<image>`.
+La page d’accueil passe ainsi de 343 à 161 Ko. `_plan/decoupe.py` fait la même découpe
+sur un `index.html` dont le plan aurait été recollé en entier.
+
 Le rendu crayon vient de trois choses : chaque trait est tracé par `main_levee()`, qui
 ajoute un tremblement lissé et un dépassement aux extrémités, puis repassé une seconde
 fois en plus clair ; les murs sont pochés par des hachures à 45° générées mur par mur et
