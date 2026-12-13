@@ -504,6 +504,8 @@ EN = {
 "la Corniche vendéenne à pied": "the Corniche vendéenne on foot",
 "l’île d’Yeu depuis Saint-Gilles": "the Île d’Yeu from Saint-Gilles",
 "un week-end à deux": "a weekend for two",
+"quelle plage choisir": "which beach to choose",
+"venir sans voiture": "getting here without a car",
 "Nos guides": "Our guides",
 "Autour de la maison": "Around the house",
 "L’île d’Yeu": "Île d’Yeu",
