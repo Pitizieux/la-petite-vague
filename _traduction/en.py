@@ -140,6 +140,26 @@ EN = {
 "Vanessa — séjour à deux, novembre 2026": "Vanessa — stay for two, November 2026 (translated from French)",
 "[mois année]": "[month year]",
 
+# ——— Le week-end (section ajoutée après le bureau) ————————————
+"Le week-end": "The weekend",
+"Un week-end à deux": "A weekend for two",
+"à Saint-Hilaire-de-Riez": "in Saint-Hilaire-de-Riez",
+"Deux nuits suffisent. On arrive le vendredi soir, le lit est fait, et le samedi matin la corniche est à dix minutes de marche. Une maison de plain-pied pensée pour deux, avec sa terrasse et son jardin.":
+  "Two nights is enough. You arrive on Friday evening to a made bed, and on Saturday morning the clifftop path is a ten-minute walk away. A single-level house made for two, with its own terrace and garden.",
+"Deux nuits minimum": "Two nights minimum",
+"Du vendredi au dimanche hors vacances scolaires. Trois nuits pour les ponts de Pâques, de l’Ascension et de la Pentecôte.":
+  "Friday to Sunday outside the French school holidays. Three nights over the Easter, Ascension and Whitsun long weekends.",
+"Dès 85 € la nuit": "From €85 a night",
+"Tarif du vendredi et du samedi en saison creuse, pour deux. Ménage de fin de séjour : forfait de 65 €.":
+  "The Friday and Saturday rate in the quiet season, for two. End-of-stay cleaning: a flat €65.",
+"Rien à apporter": "Nothing to bring",
+"Arrivée à partir de 17 h, accueil sur place, lit fait et serviettes fournies. Départ le dimanche vers 9 h – 10 h.":
+  "Arrival from 5 pm, met in person, bed made and towels provided. Departure on Sunday around 9–10 am.",
+"Tout à pied": "All on foot",
+"La corniche et l’embarcadère pour l’île d’Yeu à dix minutes, la plage de Boisvinet à quinze, le port de Saint-Gilles à vingt. La gare est à quinze minutes : on peut venir sans voiture.":
+  "The clifftop path and the ferry to the Île d’Yeu ten minutes away, Boisvinet beach fifteen, the port of Saint-Gilles twenty. The station is fifteen minutes away: you can come without a car.",
+"Nos idées pour un week-end à deux sur la côte": "Ideas for a weekend for two on the coast (in French)",
+
 # ——— 03 En images ————————————————————————————————————————————
 "03 — En images": "03 — In pictures",
 "Les petites choses": "The small things",
@@ -506,6 +526,7 @@ EN = {
 "un week-end à deux": "a weekend for two",
 "quelle plage choisir": "which beach to choose",
 "venir sans voiture": "getting here without a car",
+"Saint-Hilaire-de-Riez en hiver": "Saint-Hilaire-de-Riez in winter",
 "Nos guides": "Our guides",
 "Autour de la maison": "Around the house",
 "L’île d’Yeu": "Île d’Yeu",
