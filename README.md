@@ -119,6 +119,11 @@ propre pour Perplexity. Ce qui est en place dans le dépôt :
   sitemap à Bing et aux moteurs partenaires. La clé est le fichier `8bc700d4…e8df.txt` à la
   racine : **ne le supprimez pas**.
 
+Mesure d'audience : GoatCounter (sans cookie, donc sans bandeau de consentement), compte
+`lapetitevague85` sur https://lapetitevague85.goatcounter.com. Le script est dans le `<head>`
+de chaque page (la page anglaise le reprend via `gen.py`). Les visites venues de ChatGPT
+arrivent avec `utm_source=chatgpt.com` et apparaissent dans les campagnes et les référents.
+
 À faire hors du dépôt, une fois :
 
 1. **Bing Webmaster Tools** (bing.com/webmasters) → *Importer depuis Google Search Console*
