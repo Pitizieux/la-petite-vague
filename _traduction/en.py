@@ -105,9 +105,10 @@ EN = {
 "La pause à dix minutes": "A ten-minute break",
 "La corniche à dix minutes de marche, la plage à quinze. De quoi couper vraiment entre deux réunions.":
   "The clifftop path is ten minutes away on foot, the beach fifteen. Enough to properly stop between two meetings.",
+"Au mois": "By the month",
 "Au mois, l’hiver": "By the month, in winter",
-"Pour un séjour long hors saison, la nuitée baisse de 25 à 30 %. Une parenthèse de travail au bord de l’eau, à prix de novembre.":
-  "For a long off-season stay the nightly rate drops by 25–30%. A stretch of work by the sea, at November prices.",
+"Pour un séjour au mois, la nuitée baisse de 20 %. Une parenthèse de travail au bord de l’eau, à prix de novembre.":
+  "For a stay by the month the nightly rate drops by 20%. A stretch of work by the sea, at November prices.",
 
 # ——— Une journée ici —————————————————————————————————————————
 "Une journée ici": "A day here",
@@ -311,30 +312,28 @@ EN = {
 "Prix par nuit pour deux, hors ménage et taxe de séjour. Le second montant s’applique aux nuits du vendredi et du samedi.":
   "Per night for two, before cleaning and tourist tax. The second figure applies to Friday and Saturday nights.",
 "Saison creuse": "Low season",
-"Octobre, novembre, janvier à mars hors vacances": "October, November, January to March outside the holidays",
-"75 € · 85 €": "€75 · €85",
+"Novembre à mars": "November to March",
+"59 € · 69 €": "€59 · €69",
 "2 nuits minimum": "2 nights minimum",
-"Vacances scolaires, juin et septembre": "School holidays, June and September",
-"Toussaint, Noël, février, printemps — et les deux mois qui encadrent l’été":
-  "All Saints', Christmas, February, Easter holidays — and the two months either side of summer",
-"95 € · 105 €": "€95 · €105",
+"Printemps et arrière-saison": "Spring and late season",
+"Avril à juin, septembre et octobre": "April to June, September and October",
+"69 € · 79 €": "€69 · €79",
 "2 nuits · 3 en vacances": "2 nights · 3 in the holidays",
 "Ponts et week‑ends fériés": "Long weekends and bank holidays",
 "Pâques, Ascension, Pentecôte": "Easter, Ascension, Whitsun",
-"115 € à 120 €": "€115 to €120",
+"79 €": "€79",
 "3 nuits minimum": "3 nights minimum",
 "Plein été": "High summer",
-"120 € · 130 €": "€120 · €130",
+"99 € à 115 €": "€99 to €115",
 "5 nuits en juillet · 7 en août": "5 nights in July · 7 in August",
 "À la semaine": "By the week",
 "— 10 % de moins hors juillet‑août.": "— 10% off outside July and August.",
-"— 25 à 30 % de moins. C’est la formule pensée pour le télétravail, bureau compris.":
-  "— 25–30% off. This is the one meant for working remotely, study included.",
+"— 20 % de moins. C’est la formule pensée pour le télétravail, bureau compris.": "— 20% off. This is the one meant for working remotely, study included.",
 "Ménage": "Cleaning",
-"— forfait de 65 € en fin de séjour.": "— a flat €65 at the end of the stay.",
+"— forfait de 69 € en fin de séjour.": "— a flat €69 at the end of the stay.",
 "Taxe de séjour": "Tourist tax",
 "— collectée par Airbnb au moment de la réservation.": "— collected by Airbnb when you book.",
-"Forfait de 65 €": "Flat fee of €65",
+"Forfait de 69 €": "Flat fee of €69",
 "Collectée par Airbnb": "Collected by Airbnb",
 "Ces montants sont indicatifs : le calendrier d’Airbnb fait foi, et les prix y suivent la demande au jour le jour.":
   "These figures are a guide: the Airbnb calendar is what counts, and prices there follow demand day by day.",
@@ -422,8 +421,8 @@ EN = {
 "Deux, et deux seulement. Il y a une chambre avec un lit de 160 cm ; la seconde pièce est un bureau, pas un couchage. C’est un logement pensé pour un couple, ou pour une personne seule qui vient travailler au calme. Les animaux ne sont pas admis. Pour un séjour à deux, voyez nos idées de":
   "Two, and only two. There is one bedroom with a 160 cm bed; the second room is a study, not a sleeping room. The house is meant for a couple, or for one person coming to work in peace. Pets are not allowed. For a stay for two, see our ideas for",
 "Peut-on y travailler quelques semaines ?": "Could we work from here for a few weeks?",
-"C’est même une bonne idée hors saison. Le bureau est une pièce fermée avec sa fenêtre, le wifi est en fibre, et un séjour au mois bénéficie de 25 à 30 % de réduction l’hiver. La corniche est à dix minutes pour la pause de midi.":
-  "Out of season it's a good idea. The study is a room that shuts, with its own window, the wifi is fibre, and a stay by the month gets 25–30% off in winter. The clifftop path is ten minutes away for a lunch break.",
+"C’est même une bonne idée hors saison. Le bureau est une pièce fermée avec sa fenêtre, le wifi est en fibre, et un séjour au mois bénéficie de 20 % de réduction. La corniche est à dix minutes pour la pause de midi.":
+  "Out of season it's a good idea. The study is a room that shuts, with its own window, the wifi is fibre, and a stay by the month gets 20% off. The clifftop path is ten minutes away for a lunch break.",
 "Qui nous accueille à l’arrivée ?": "Who meets us when we arrive?",
 "Halo Conciergerie, une conciergerie professionnelle de Saint-Gilles-Croix-de-Vie. Elle vous remet les clés, vous fait le tour de la maison et reste joignable pendant tout le séjour. Elle propose aussi, si vous le souhaitez, du ménage en cours de séjour, des courses déposées avant votre arrivée ou l’organisation d’un moment particulier.":
   "Halo Conciergerie, a professional concierge service in Saint-Gilles-Croix-de-Vie. They hand over the keys, show you round the house and stay reachable for the whole stay. If you'd like, they also offer mid-stay cleaning, groceries delivered before you arrive, or help arranging something special.",
@@ -441,7 +440,7 @@ EN = {
 "Airbnb": "Airbnb",
 "Le calendrier et les tarifs y sont tenus à jour au fil des saisons — basse lumière d’hiver, matins de juin, plein été. Quelques clics, et la maison vous attend, volets ouverts.":
   "Dates and prices are kept up to date there through the seasons — low winter light, June mornings, high summer. A few clicks, and the house is waiting for you with the shutters open.",
-"à partir de 75 €": "from €75",
+"à partir de 59 €": "from €59",
 "la nuit, selon la saison": "a night, depending on the season",
 "Voir les disponibilités sur Airbnb": "See available dates on Airbnb",
 "Une question avant de réserver ? La messagerie Airbnb reste le plus simple : on répond vite, et volontiers. Sur place, c’est Halo Conciergerie, à Saint-Gilles-Croix-de-Vie, qui vous accueille et veille au bon déroulement du séjour.":
@@ -451,7 +450,7 @@ EN = {
 "85270 Saint-Hilaire-de-Riez, Vendée": "85270 Saint-Hilaire-de-Riez, Vendée, France",
 "Réserver sur Airbnb": "Book on Airbnb",
 "Vues aériennes © Google": "Aerial views © Google",
-"à partir de 75 € la nuit": "from €75 a night",
+"à partir de 59 € la nuit": "from €59 a night",
 "2 voyageurs · terrasse et jardin": "2 guests · terrace and garden",
 
 # ——— Visionneuse —————————————————————————————————————————————
@@ -541,7 +540,7 @@ LD = {
 # moteurs et les aperçus de lien, et la langue déclarée.
 META = {
   "titre": "La petite vague — a house for two in Saint-Hilaire-de-Riez",
-  "description": "A single-level house for two in Saint-Hilaire-de-Riez, Vendée: private terrace and garden, a study with a door. Clifftop path 10 min on foot. From €75 a night.",
+  "description": "A single-level house for two in Saint-Hilaire-de-Riez, Vendée: private terrace and garden, a study with a door. Clifftop path 10 min on foot. From €59 a night.",
   "og_titre": "La petite vague — a house for two, between sea and marsh",
   "og_description": "Fifty-five square metres for two in Saint-Hilaire-de-Riez: private terrace and garden, a study with a door that shuts, the clifftop path ten minutes away on foot.",
 }
