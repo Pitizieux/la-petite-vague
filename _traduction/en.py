@@ -505,6 +505,7 @@ EN = {
 "l’île d’Yeu depuis Saint-Gilles": "the Île d’Yeu from Saint-Gilles",
 "un week-end en amoureux en Vendée": "a romantic weekend in the Vendée",
 "Saint-Hilaire-de-Riez en hiver": "Saint-Hilaire-de-Riez in winter",
+"où loger à Saint-Gilles-Croix-de-Vie et Saint-Hilaire-de-Riez": "where to stay in Saint-Gilles-Croix-de-Vie and Saint-Hilaire-de-Riez",
 "week-end en amoureux en Vendée": "romantic weekends in the Vendée",
 "quelle plage choisir": "which beach to choose",
 "venir sans voiture": "getting here without a car",
@@ -520,6 +521,8 @@ EN = {
 # Données structurées (JSON-LD) de la page d'accueil : valeurs françaises à
 # remplacer dans la version anglaise. Clé = valeur française EXACTE du JSON-LD.
 LD = {
+  "Maison pour deux voyageurs au 223 bis rue Georges Clemenceau, à Saint-Hilaire-de-Riez, à la limite de Saint-Gilles-Croix-de-Vie (port à 20 minutes à pied). À ne pas confondre avec d’autres locations au nom proche dans la commune, prévues pour plus de voyageurs.":
+    "A house for two guests at 223 bis rue Georges Clemenceau, Saint-Hilaire-de-Riez, on the edge of Saint-Gilles-Croix-de-Vie (the harbour is a 20-minute walk). Not to be confused with other rentals with a similar name in the same town, which sleep more guests.",
   "Maison de plain-pied de 55 m² pour deux voyageurs, avec 110 m² de terrasse et de jardin privatifs et un bureau fermé, à Saint-Hilaire-de-Riez. Corniche vendéenne à 10 minutes à pied, plage de Boisvinet à 15 minutes.":
     "A 55 m² single-level house for two guests, with 110 m² of private terrace and garden and a study with a door, in Saint-Hilaire-de-Riez (Vendée, France). The Corniche vendéenne clifftop path is 10 minutes away on foot, Boisvinet beach 15 minutes.",
   "La petite vague – maison pour deux à Saint-Hilaire-de-Riez": "La petite vague – a house for two in Saint-Hilaire-de-Riez",
