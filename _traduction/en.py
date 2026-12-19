@@ -419,8 +419,8 @@ EN = {
 "La Bourrine du Bois Juquaud, Escale Pêche au cœur de la criée, les musées de Saint-Gilles, le marché couvert. Et la maison : les tempêtes vues de la corniche sont un spectacle, et l’on rentre se sécher au chaud.":
   "La Bourrine du Bois Juquaud, Escale Pêche at the fish auction, the museums in Saint-Gilles, the covered market. And the house itself: a storm watched from the clifftop path is worth the trip, and you come back in to dry off in the warm.",
 "Combien de personnes peut-on être ?": "How many of us can stay?",
-"Deux, et deux seulement. Il y a une chambre avec un lit de 160 cm ; la seconde pièce est un bureau, pas un couchage. C’est un logement pensé pour un couple, ou pour une personne seule qui vient travailler au calme. Les animaux ne sont pas admis.":
-  "Two, and only two. There is one bedroom with a 160 cm bed; the second room is a study, not a sleeping room. The house is meant for a couple, or for one person coming to work in peace. Pets are not allowed.",
+"Deux, et deux seulement. Il y a une chambre avec un lit de 160 cm ; la seconde pièce est un bureau, pas un couchage. C’est un logement pensé pour un couple, ou pour une personne seule qui vient travailler au calme. Les animaux ne sont pas admis. Pour un séjour à deux, voyez nos idées de":
+  "Two, and only two. There is one bedroom with a 160 cm bed; the second room is a study, not a sleeping room. The house is meant for a couple, or for one person coming to work in peace. Pets are not allowed. For a stay for two, see our ideas for",
 "Peut-on y travailler quelques semaines ?": "Could we work from here for a few weeks?",
 "C’est même une bonne idée hors saison. Le bureau est une pièce fermée avec sa fenêtre, le wifi est en fibre, et un séjour au mois bénéficie de 25 à 30 % de réduction l’hiver. La corniche est à dix minutes pour la pause de midi.":
   "Out of season it's a good idea. The study is a room that shuts, with its own window, the wifi is fibre, and a stay by the month gets 25–30% off in winter. The clifftop path is ten minutes away for a lunch break.",
@@ -503,7 +503,9 @@ EN = {
 "Nos guides pour préparer le séjour :": "Our guides for planning your stay (in French):",
 "la Corniche vendéenne à pied": "the Corniche vendéenne on foot",
 "l’île d’Yeu depuis Saint-Gilles": "the Île d’Yeu from Saint-Gilles",
-"un week-end à deux": "a weekend for two",
+"un week-end en amoureux en Vendée": "a romantic weekend in the Vendée",
+"Saint-Hilaire-de-Riez en hiver": "Saint-Hilaire-de-Riez in winter",
+"week-end en amoureux en Vendée": "romantic weekends in the Vendée",
 "quelle plage choisir": "which beach to choose",
 "venir sans voiture": "getting here without a car",
 "Nos guides": "Our guides",

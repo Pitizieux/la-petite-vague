@@ -108,7 +108,8 @@ FAQ_FIN = '<!-- FAQ-LD:FIN -->'
 
 
 def texte_brut(fragment):
-    return clef(html.unescape(re.sub(r'<[^>]+>', ' ', fragment)))
+    # un lien dans une réponse laisse un blanc avant le point qui le suit : on le retire
+    return re.sub(r' ([.,)])', r'\1', clef(html.unescape(re.sub(r'<[^>]+>', ' ', fragment))))
 
 
 def faq_ld(page, langue):
