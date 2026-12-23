@@ -202,9 +202,7 @@ Une fois une information remplie, retirez le `<span class="ac">…</span>` autou
 coloré disparaît. Et pensez au dictionnaire anglais (`_traduction/en.py`) si le texte que
 vous modifiez y a une clé — sinon il restera en français côté anglais.
 
-**Photos qui manquent** : le bureau (une section entière lui est consacrée, sans photo) et
-le mobilier d’extérieur (la terrasse et le jardin sont beaux mais vides — un voyageur peut
-croire qu’il n’y a rien dehors).
+**Photo qui manque** : le bureau (une section entière lui est consacrée, sans photo).
 
 ## Coordonnées affichées
 
@@ -238,13 +236,14 @@ réellement convenu avec elle.
 | Fichier | Où il apparaît |
 |---|---|
 | `photos/chambre.jpg` | Accroche |
-| `photos/sejour.jpg` | Galerie « La maison » |
+| `photos/salon.jpg` | Galerie « La maison » |
+| `photos/sejour.jpg` | Portfolio « En images » |
 | `photos/cuisine.jpg` | Galerie « La maison » |
 | `photos/terrasse.jpg` | Galerie « La maison » |
 | `photos/facade.jpg` | Bandeau pleine largeur |
 | `photos/carte-quartier.jpg` | Section « Le lieu » |
 | `photos/carte-cote.jpg` | Bandeau pleine largeur |
-| `photos/pf-*.jpg` | Portfolio « En images », onze photos |
+| `photos/pf-*.jpg` | Portfolio « En images », quinze photos, plus `sejour.jpg` |
 | `photos/partage.jpg` | Nulle part sur la page : c’est la vignette d’aperçu du lien (1200 × 630, recadrée dans `pf-sejour-soir.jpg`) |
 
 La page affiche les versions **`.webp`** de ces photos (30 à 50 % plus légères) ; les `.jpg`
@@ -303,7 +302,8 @@ noirs levés pour un rendu mat, contraste adouci, légère chaleur, saturation r
 Le portfolio le reçoit à pleine force (0,85), les autres photos à force réduite (0,45),
 de sorte que la section « En images » se détache sans jurer avec le reste.
 
-Les deux captures cartographiques ne sont pas étalonnées.
+Les deux captures cartographiques ne sont pas étalonnées, ni les photos retouchées de décembre 2026
+(lumière, couleurs et verticales déjà corrigées une par une).
 
 Pour refaire une série, reprenez la fonction `doux()` du script de production, ou demandez
 à Claude de régénérer les photos avec une autre force.

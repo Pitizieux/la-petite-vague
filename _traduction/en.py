@@ -461,6 +461,26 @@ EN = {
 "Photo suivante": "Next photo",
 
 # ——— Descriptions des photos (attribut alt) ——————————————————
+"La terrasse et son salon d’extérieur gris, devant la haie": "The terrace and its grey outdoor sofa, in front of the hedge",
+"Le séjour, mur vert, canapé clair et table basse ronde": "The living room, green wall, pale sofa and round coffee table",
+"Le canapé d’angle de la terrasse, en façade": "The corner sofa on the front terrace",
+"La cuisine ouverte, sa grande table de bois clair et ses tabourets": "The open kitchen, its big pale wood table and stools",
+"La chambre de La petite vague, mur bleu, lit fait et lampes allumées": "The bedroom at La petite vague, blue wall, made bed and lamps lit",
+"La chambre, mur bleu, lit fait et gravure de vague": "The bedroom, blue wall, made bed and wave print",
+"Le lit et la fenêtre sur le jardin, reflétés dans le miroir rond": "The bed and the garden window, reflected in the round mirror",
+"Le miroir rond au-dessus de la commode et le rideau du dressing": "The round mirror above the chest of drawers, and the wardrobe curtain",
+"La douche vitrée, la vasque et le miroir rétroéclairé": "The glazed shower, the basin and the backlit mirror",
+"Un transat rayé bleu et blanc dans le jardin, à l’arrière de la maison": "A blue and white striped deckchair in the garden, behind the house",
+"Le salon d’extérieur vu de dos, entre les graviers, les plantes et la haie": "The outdoor sofa from behind, between the gravel, the plants and the hedge",
+"Le lave-linge, le sèche-serviettes et le coffre à linge en bois": "The washing machine, the towel warmer and the wooden laundry chest",
+"Un hortensia rose au pied du mur": "A pink hydrangea at the foot of the wall",
+"La table haute de la cuisine et ses quatre tabourets verts": "The high kitchen table and its four green stools",
+"Le salon d’extérieur": "The outdoor sofa",
+"Côté graviers": "The gravel side",
+"Grand ouvert sur la terrasse": "Wide open onto the terrace",
+"Le linge aussi a son coin": "Laundry has its own corner too",
+"L’hortensia, au pied du mur": "The hydrangea, by the wall",
+"Quatre tabourets, une grande table": "Four stools, one big table",
 "La chambre de La petite vague, mur bleu et lit fait":
   "The bedroom at La petite vague, blue wall and made bed",
 "Le séjour ouvert sur la terrasse par une grande baie vitrée":
