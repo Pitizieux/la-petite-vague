@@ -52,13 +52,20 @@ import { animate, scroll, stagger, press } from 'motion';
         });
       })(nom);
 
-      var bas = tous('.accroche-bas > p, .repere, .actions', acc);
+      // Le paragraphe d'accroche reste visible dès le premier rendu (c'est le plus grand
+      // texte de l'écran mobile, celui que Google mesure) : il glisse seulement.
+      var texte = tous('.accroche-bas > p', acc);
+      var bas = tous('.repere, .actions', acc);
       var photo = acc.querySelector('.accroche-photo'), houle = acc.querySelector('.houle');
       var entete = document.getElementById('entete');
 
       animate(acc.querySelector('.chapeau'), { opacity: [0, 1], y: [14, 0] }, { duration: 0.8, ease: DOUX, delay: 0.1 });
-      animate(mots, { y: ['112%', '0%'], rotate: [5, 0] },
+      // Sur mobile, le nom est affiché d'emblée : le faire monter mot à mot retardait
+      // de plusieurs secondes l'affichage du plus grand texte de l'écran.
+      if (!petit) animate(mots, { y: ['112%', '0%'], rotate: [5, 0] },
         { duration: 1.25, ease: DOUX, delay: stagger(0.11, { startDelay: 0.18 }) });
+      animate(texte, { y: [26, 0] }, { duration: 0.9, ease: DOUX, delay: 0.65 })
+        .then(function () { nettoyer(texte); });
       animate(bas, { opacity: [0, 1], y: [26, 0] },
         { duration: 0.9, ease: DOUX, delay: stagger(0.1, { startDelay: 0.75 }) })
         .then(function () { nettoyer(bas); });

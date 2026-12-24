@@ -590,7 +590,8 @@ h2 .ligne > span,.h1-nom .mot > span{display:inline-block;will-change:transform}
 .mo [data-r="titre"]:not(.vu){opacity:1;visibility:hidden}
 .mo [data-r="liste"]:not(.vu){opacity:1}
 .mo [data-r="liste"]:not(.vu) > *{opacity:0}
-.mo .accroche:not(.vu) .h1-nom,.mo .accroche:not(.vu) .chapeau,.mo .accroche:not(.vu) .accroche-bas{visibility:hidden}
+.mo .accroche:not(.vu) .chapeau,.mo .accroche:not(.vu) .accroche-bas > div{visibility:hidden}
+@media (min-width:900px){.mo .accroche:not(.vu) .h1-nom{visibility:hidden}}
 .mo .distances:not(.vu) .pas::after,.mo .tarif:not(.vu) .plage::after{transform:scaleX(0)}
 .distances .pas::after,.plage::after{transition:transform 1.2s var(--doux) .15s}
 .distances li:nth-child(2) .pas::after{transition-delay:.22s}
