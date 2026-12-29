@@ -374,8 +374,8 @@ EN = {
 "10 h au plus tard": "By 10 am",
 "Durée minimum": "Minimum stay",
 "2 à 7 nuits selon la saison": "2 to 7 nights depending on the season",
-"Accueil et remise des clés": "Welcome and keys",
-"Sur place, par Halo Conciergerie": "In person, by Halo Conciergerie",
+"Remise des clés": "Keys",
+"Boîte à clé, arrivée autonome": "Key box, self check-in",
 "Ménage de fin de séjour": "End-of-stay cleaning",
 "Animaux": "Pets",
 "Non admis": "Not allowed",
@@ -383,12 +383,12 @@ EN = {
 "Gratuit dans la rue": "Free in the street",
 
 # ——— La conciergerie ——————————————————————————————————————————
-"Qui vous accueille": "Who meets you",
+"Sur place": "On the ground",
 "Halo Conciergerie,": "Halo Conciergerie,",
 "à": "in",
 "Saint-Gilles": "Saint-Gilles",
-"Une conciergerie professionnelle installée à Saint-Gilles-Croix-de-Vie vous reçoit à votre arrivée, vous remet les clés et vous montre la maison. Elle reste joignable pendant tout le séjour : une question, un imprévu, une envie de dernière minute, c’est à elle qu’on s’adresse.":
-  "A professional concierge service based in Saint-Gilles-Croix-de-Vie meets you on arrival, hands over the keys and shows you round. They stay reachable for the whole stay: a question, something unexpected, a last-minute idea — they're who you ask.",
+"Une conciergerie professionnelle installée à Saint-Gilles-Croix-de-Vie veille sur la maison. Vous arrivez en autonomie, avec une boîte à clé, et elle reste joignable pendant tout le séjour : une question, un imprévu, une envie de dernière minute, c’est à elle qu’on s’adresse.":
+  "A professional concierge service based in Saint-Gilles-Croix-de-Vie looks after the house. You let yourselves in with a key box, and they stay reachable for the whole stay: a question, something unexpected, a last-minute idea — they're who you ask.",
 "Elle peut aussi s’occuper du reste": "They can also take care of the rest",
 "Ménage en cours de séjour et change du linge": "Mid-stay cleaning and fresh linen",
 "Courses déposées avant votre arrivée": "Groceries delivered before you arrive",
@@ -444,9 +444,9 @@ EN = {
 "Peut-on y travailler quelques semaines ?": "Could we work from here for a few weeks?",
 "C’est même une bonne idée hors saison. Le bureau est une pièce fermée avec sa fenêtre, le wifi est en fibre, et un séjour au mois bénéficie de 20 % de réduction. La corniche est à dix minutes pour la pause de midi.":
   "Out of season it's a good idea. The study is a room that shuts, with its own window, the wifi is fibre, and a stay by the month gets 20% off. The clifftop path is ten minutes away for a lunch break.",
-"Qui nous accueille à l’arrivée ?": "Who meets us when we arrive?",
-"Halo Conciergerie, une conciergerie professionnelle de Saint-Gilles-Croix-de-Vie. Elle vous remet les clés, vous fait le tour de la maison et reste joignable pendant tout le séjour. Elle propose aussi, si vous le souhaitez, du ménage en cours de séjour, des courses déposées avant votre arrivée ou l’organisation d’un moment particulier.":
-  "Halo Conciergerie, a professional concierge service in Saint-Gilles-Croix-de-Vie. They hand over the keys, show you round the house and stay reachable for the whole stay. If you'd like, they also offer mid-stay cleaning, groceries delivered before you arrive, or help arranging something special.",
+"Comment se passe l’arrivée ?": "How does arrival work?",
+"En autonomie, à partir de 16 h : les clés sont dans une boîte à clé sécurisée. Halo Conciergerie, une conciergerie professionnelle de Saint-Gilles-Croix-de-Vie, reste joignable pendant tout le séjour. Elle propose aussi, si vous le souhaitez, du ménage en cours de séjour, des courses déposées avant votre arrivée ou l’organisation d’un moment particulier.":
+  "You let yourselves in from 4 pm: the keys are in a secure key box. Halo Conciergerie, a professional concierge service in Saint-Gilles-Croix-de-Vie, stays reachable for the whole stay. If you'd like, they also offer mid-stay cleaning, groceries delivered before you arrive, or help arranging something special.",
 "Les draps et serviettes sont-ils fournis ?": "Are bed linen and towels provided?",
 "Non, ils sont en option. Apportez vos draps pour un lit de 160 cm et vos serviettes, ou demandez-les avant votre arrivée à Halo Conciergerie, qui peut aussi faire le lit. Les tarifs sont dans les infos pratiques.":
   "No, they are optional. Bring sheets for a 160 cm bed and your own towels, or ask Halo Conciergerie for them before you arrive; they can also make the bed. Prices are under Good to know.",
@@ -464,8 +464,8 @@ EN = {
 "à partir de 59 €": "from €59",
 "la nuit, selon la saison": "a night, depending on the season",
 "Voir les disponibilités sur Airbnb": "See available dates on Airbnb",
-"Une question avant de réserver ? La messagerie Airbnb reste le plus simple : on répond vite, et volontiers. Sur place, c’est Halo Conciergerie, à Saint-Gilles-Croix-de-Vie, qui vous accueille et veille au bon déroulement du séjour.":
-  "A question before you book? Airbnb messages are the simplest way: we answer quickly, and gladly. On the ground it's Halo Conciergerie, in Saint-Gilles-Croix-de-Vie, who welcome you and keep an eye on the stay.",
+"Une question avant de réserver ? La messagerie Airbnb reste le plus simple : on répond vite, et volontiers. Sur place, c’est Halo Conciergerie, à Saint-Gilles-Croix-de-Vie, qui veille au bon déroulement du séjour.":
+  "A question before you book? Airbnb messages are the simplest way: we answer quickly, and gladly. On the ground it's Halo Conciergerie, in Saint-Gilles-Croix-de-Vie, who keep an eye on the stay.",
 
 # ——— Pied de page et barre mobile —————————————————————————————
 "85270 Saint-Hilaire-de-Riez, Vendée": "85270 Saint-Hilaire-de-Riez, Vendée, France",
