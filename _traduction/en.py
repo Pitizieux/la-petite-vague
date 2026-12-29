@@ -55,8 +55,8 @@ EN = {
 "ralentir": "slowing down",
 "Du bois clair, du lin, des murs couleur de vague et beaucoup de jour. Tout est de plain‑pied : une chambre, un bureau, une salle d’eau, un séjour ouvert sur la cuisine. Et, devant comme derrière, cent dix mètres carrés d’extérieurs rien qu’à vous.":
   "Pale wood, linen, walls the colour of a wave, and a great deal of daylight. Everything is on one level: a bedroom, a study, a shower room, a living room open onto the kitchen. And front and back, a hundred and ten square metres of outdoors that are yours alone.",
-"Le lit est fait à votre arrivée, les serviettes pliées dessus. La cuisine est faite pour cuisiner vraiment — du poisson pris au port le matin, du sel de Vendée, une table que personne ne quitte avant la nuit.":
-  "The bed is made when you arrive, the towels folded on top. The kitchen is meant for proper cooking — fish bought at the harbour that morning, Vendée salt, a table nobody leaves before dark.",
+"La cuisine est faite pour cuisiner vraiment — du poisson pris au port le matin, du sel de Vendée, une table que personne ne quitte avant la nuit.":
+  "The kitchen is meant for proper cooking — fish bought at the harbour that morning, Vendée salt, a table nobody leaves before dark.",
 "Le séjour": "The living room",
 "La cuisine": "The kitchen",
 "La terrasse": "The terrace",
@@ -140,6 +140,27 @@ EN = {
 "Avis 5 étoiles sur Airbnb": "5-star review on Airbnb",
 "Vanessa — séjour à deux, novembre 2026": "Vanessa — stay for two, November 2026 (translated from French)",
 "[mois année]": "[month year]",
+
+# ——— Le week-end (section après le bureau) ————————————
+"Le week-end": "The weekend",
+"Un week-end à deux": "A weekend for two",
+"à Saint-Hilaire-de-Riez": "in Saint-Hilaire-de-Riez",
+"Deux nuits suffisent. On arrive le vendredi, et le samedi matin la corniche est à dix minutes de marche. Une maison de plain-pied pensée pour deux, avec sa terrasse et son jardin.":
+  "Two nights is enough. You arrive on Friday, and on Saturday morning the clifftop path is a ten-minute walk away. A single-level house made for two, with its own terrace and garden.",
+"138 € les deux nuits": "€138 for two nights",
+"Du vendredi au dimanche, de novembre à mars, pour deux, hors taxe de séjour. Ménage en option : 69 €.":
+  "Friday to Sunday, November to March, for two, before tourist tax. Optional cleaning: €69.",
+"Deux nuits minimum": "Two nights minimum",
+"Hors vacances et jours fériés. Trois nuits pour les ponts de Pâques, de l’Ascension et de la Pentecôte.":
+  "Outside holidays. Three nights over the Easter, Ascension and Whitsun long weekends.",
+"De 16 h à 10 h": "From 4 pm to 10 am",
+"Arrivée à partir de 16 h, départ à 10 h au plus tard. Le lit peut être fait pour votre arrivée, en option.":
+  "Check-in from 4 pm, check-out by 10 am. The bed can be made for your arrival, as an option.",
+"Tout à pied": "All on foot",
+"La corniche à dix minutes, la plage de Boisvinet à quinze, le port de Saint-Gilles à vingt. La gare est à quinze minutes : on peut venir sans voiture.":
+  "The clifftop path is ten minutes away, Boisvinet beach fifteen, the port of Saint-Gilles twenty. The station is fifteen minutes away: you can come without a car.",
+"Combien coûte un séjour à deux, dates et exemples": "What a stay for two costs, with dates and examples (in French)",
+"le budget d’un séjour à deux": "what a stay for two costs",
 
 # ——— 03 En images ————————————————————————————————————————————
 "03 — En images": "03 — In pictures",
@@ -282,8 +303,8 @@ EN = {
 "Tout ce qu’il faut,": "Everything you need,",
 "rien de": "nothing",
 "plus": "more",
-"Vous arrivez les mains vides : le linge est fourni, les lits sont faits, la cuisine est équipée pour de vrais repas.":
-  "You arrive empty-handed: linen provided, the bed made, the kitchen equipped for real meals.",
+"La cuisine est équipée pour de vrais repas. Le linge, le lit fait à l’arrivée et le ménage sont en option.":
+  "The kitchen is equipped for real meals. Linen, a made bed on arrival and cleaning are optional extras.",
 "Four et plaques de cuisson": "Oven and hob",
 "Lave-vaisselle": "Dishwasher",
 "Réfrigérateur avec congélateur": "Fridge with freezer",
@@ -291,7 +312,7 @@ EN = {
 "Salon de jardin et barbecue": "Garden furniture and barbecue",
 "Vaisselle et ustensiles pour deux": "Crockery and utensils for two",
 "Le confort": "Comfort",
-"Lit fait à l’arrivée, linge de toilette fourni": "Bed made on arrival, towels provided",
+"Linge et lit fait à l’arrivée, en option": "Linen and made bed on arrival, optional",
 "Lave-linge": "Washing machine",
 "Wifi fibre": "Fibre wifi",
 "Télévision": "Television",
@@ -330,10 +351,10 @@ EN = {
 "— 10 % de moins hors juillet‑août.": "— 10% off outside July and August.",
 "— 20 % de moins. C’est la formule pensée pour le télétravail, bureau compris.": "— 20% off. This is the one meant for working remotely, study included.",
 "Ménage": "Cleaning",
-"— forfait de 69 € en fin de séjour.": "— a flat €69 at the end of the stay.",
+"— en option, au forfait de 69 €.": "— optional, at a flat €69.",
 "Taxe de séjour": "Tourist tax",
 "— collectée par Airbnb au moment de la réservation.": "— collected by Airbnb when you book.",
-"Forfait de 69 €": "Flat fee of €69",
+"En option, forfait de 69 €": "Optional, flat fee of €69",
 "Collectée par Airbnb": "Collected by Airbnb",
 "Ces montants sont indicatifs : le calendrier d’Airbnb fait foi, et les prix y suivent la demande au jour le jour.":
   "These figures are a guide: the Airbnb calendar is what counts, and prices there follow demand day by day.",
@@ -347,10 +368,10 @@ EN = {
   "All of it is in the welcome book too, waiting on the table when you arrive.",
 "Arrivée": "Check-in",
 "À partir de": "From",
-"À partir de 17 h": "From 5 pm",
+"À partir de 16 h": "From 4 pm",
 "Départ": "Check-out",
 "Avant": "Before",
-"Vers 9 h – 10 h": "Around 9–10 am",
+"10 h au plus tard": "By 10 am",
 "Durée minimum": "Minimum stay",
 "2 à 7 nuits selon la saison": "2 to 7 nights depending on the season",
 "Accueil et remise des clés": "Welcome and keys",
@@ -427,8 +448,8 @@ EN = {
 "Halo Conciergerie, une conciergerie professionnelle de Saint-Gilles-Croix-de-Vie. Elle vous remet les clés, vous fait le tour de la maison et reste joignable pendant tout le séjour. Elle propose aussi, si vous le souhaitez, du ménage en cours de séjour, des courses déposées avant votre arrivée ou l’organisation d’un moment particulier.":
   "Halo Conciergerie, a professional concierge service in Saint-Gilles-Croix-de-Vie. They hand over the keys, show you round the house and stay reachable for the whole stay. If you'd like, they also offer mid-stay cleaning, groceries delivered before you arrive, or help arranging something special.",
 "Les draps et serviettes sont-ils fournis ?": "Are bed linen and towels provided?",
-"Oui. Le lit est fait à votre arrivée et le linge de toilette vous attend dans la salle d’eau. Vous n’avez rien à apporter.":
-  "Yes. The bed is made when you arrive and the towels are waiting in the shower room. There is nothing to bring.",
+"Non, ils sont en option. Apportez vos draps pour un lit de 160 cm et vos serviettes, ou demandez-les avant votre arrivée à Halo Conciergerie, qui peut aussi faire le lit. Les tarifs sont dans les infos pratiques.":
+  "No, they are optional. Bring sheets for a 160 cm bed and your own towels, or ask Halo Conciergerie for them before you arrive; they can also make the bed. Prices are under Good to know.",
 "Comment réserver, et peut-on annuler ?": "How do we book, and can we cancel?",
 "Les réservations passent uniquement par Airbnb : le calendrier y est tenu à jour et les conditions d’annulation sont celles affichées sur l’annonce. Pour une question avant de réserver, la messagerie Airbnb est le plus direct.":
   "Bookings go through Airbnb only: the calendar there is kept up to date and the cancellation terms are the ones shown on the listing. For a question before booking, Airbnb messages are the most direct route.",

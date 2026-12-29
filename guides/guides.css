@@ -87,6 +87,16 @@ p,li{text-wrap:pretty}
 .cout .quoi{font-family:var(--serif);font-size:18px}
 .cout .valeur{font-size:15px;color:var(--gris);text-align:right}
 .cout .total .quoi,.cout .total .valeur{font-family:var(--serif);font-size:22px;color:var(--encre)}
+.tableau{margin-top:44px}
+.tableau table{width:100%;border-collapse:collapse;font-size:16px}
+.tableau caption{text-align:left;font-size:14px;color:var(--gris-clair);padding-bottom:14px}
+.tableau th,.tableau td{padding:15px 10px 15px 0;border-bottom:1px solid var(--trait);text-align:right;font-weight:300;white-space:nowrap}
+.tableau thead th{font-size:12px;letter-spacing:.06em;color:var(--terre);white-space:normal;vertical-align:bottom}
+.tableau th:first-child{text-align:left;white-space:normal}
+.tableau tbody th{font-family:var(--serif);font-size:18px}
+.tableau tbody th span{display:block;font-family:var(--sans);font-size:14px;color:var(--gris-clair);margin-top:3px}
+.tableau th:last-child,.tableau td:last-child{padding-right:0}
+@media(max-width:480px){.tableau table{font-size:15px}.tableau tbody th{font-size:16px}}
 .note{margin:24px 0 0;font-size:14.5px;line-height:1.8;color:var(--gris-clair);max-width:680px}
 
 .faq{margin-top:42px;border-top:1px solid var(--trait)}
